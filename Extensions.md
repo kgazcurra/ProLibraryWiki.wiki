@@ -1,6 +1,6 @@
 In C#, Extension methods enable you to "**add**" methods to existing types without creating a new derived type, recompiling, or otherwise modifying the original type.
 
-ProLibrary provides Extensions to solve some **commons problems** most programmers have and **reduce **the amounts of lines of code needed to achieve your goal.
+ProLibrary provides Extensions to solve some **common problems** most programmers have and **reduce **the amount of lines of code needed to achieve your goal.
 
 # Getting Started
 
