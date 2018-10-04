@@ -6,7 +6,9 @@ ProLibrary provides Extensions to solve some **common problems** most programmer
 
 The only thing you need to use this is to **import the namespace of ProLibrary's extensions**.
 
-`using KennethDevelops.ProLibrary.Extensions;`
+`C#
+using KennethDevelops.ProLibrary.Extensions;
+`
 
 # See Also
 
