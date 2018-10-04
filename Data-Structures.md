@@ -4,7 +4,7 @@ ProLibrary provides common Data Structures to manage data in a better way and sp
 
 ## Getting Started
 
-The only thing you need to do is to **import the namespace** of ProLibrary's extensions:
+The only thing you need to do is to **import the namespace** of ProLibrary's Data Structures:
 
 ```c#
 using KennethDevelops.ProLibrary.DataStructures;
