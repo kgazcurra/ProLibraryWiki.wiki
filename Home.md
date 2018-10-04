@@ -7,5 +7,8 @@ ProLibrary is a collection of scripts including [Extensions](https://github.com/
 
 ## Support
 
+If you have encountered any issues with ProLibrary please contact me at kennethdevelops+support@gmail.com
+<br>Please be kind enough to explain the issue as best as you can. Images, gifs and/or video will also be appreciated if you think it could help to understand the problem.
+
 ## See Also
 
