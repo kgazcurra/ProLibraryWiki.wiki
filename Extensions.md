@@ -2,7 +2,7 @@ In C#, Extension methods enable you to "**add**" methods to existing types witho
 
 ProLibrary provides Extensions to solve some **common problems** most programmers have and **reduce** the amount of lines of code needed to achieve your goal.
 
-# Getting Started
+## Getting Started
 
 The only thing you need to do is to **import the namespace** of ProLibrary's extensions.
 
@@ -10,7 +10,7 @@ The only thing you need to do is to **import the namespace** of ProLibrary's ext
 using KennethDevelops.ProLibrary.Extensions;
 ```
 
-# See Also
+## See Also
 
 * [Extension Methods (C# Programming Guide)](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods)
 
