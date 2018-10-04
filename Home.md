@@ -11,7 +11,7 @@ As seen above, it is no more than a single file, so as long as you import that i
 
 After the import is done, you'll see the Unity Editor loading the library and after a few seconds you'll be ready to begin using ProLibrary by just importing the namespace of the script you want to use. 
 
-Check the other pages in this wiki to see examples of how to use the library correctly
+Check the other pages in this wiki to see examples about how to use the library properly.
 
 ## Support
 
