@@ -3,7 +3,15 @@
 ProLibrary is a collection of scripts including [Extensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/Extensions), common [Data Structures](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Structures), some common [Pathfinding algorithms](https://github.com/kgazcurra/ProLibraryWiki/wiki/Pathfinding), [Managers](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers) and [Utilities](https://github.com/kgazcurra/ProLibraryWiki/wiki/Utilities) that were designed to make your work easier.
 
 ## Getting Started
+Just after purchasing ProLibrary in the Asset Store you should be prompted to download and import the Asset and then the following dialog will appear:
 
+[[https://github.com/kgazcurra/ProLibraryWiki/blob/master/importing.PNG|alt=Importing ProLibrary]]
+
+As seen above, it is no more than a single file, so as long as you import that it is ok. I recommend you to not change the location of the library for precaution.
+
+After the import is done, you'll see the Unity Editor loading the library and after a few seconds you'll be ready to begin using ProLibrary by just importing the namespace of the script you want to use. 
+
+Check the other pages in this wiki to see examples of how to use the library correctly
 
 ## Support
 
@@ -13,3 +21,9 @@ Please be kind enough to explain the issue as best as you can. Images, gifs and/
 
 ## See Also
 
+* [Unity User Manual - Using the Asset Store](https://docs.unity3d.com/Manual/AssetStore.html)
+* [ProLibrary - Extensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/Extensions)
+* [ProLibrary - Data Structures](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Structures)
+* [ProLibrary - Pathfinding](https://github.com/kgazcurra/ProLibraryWiki/wiki/Pathfinding)
+* [ProLibrary - Managers](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
+* [ProLibrary - Utilities](https://github.com/kgazcurra/ProLibraryWiki/wiki/Utilities)
