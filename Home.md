@@ -23,6 +23,8 @@ If you have encountered any issues with ProLibrary please contact me at kennethd
 
 Please be kind enough to explain the issue as best as you can. Images, gifs and/or video will also be appreciated if you think it could help to understand the problem.
 
+For any other comment on this wiki or ProLibrary itself, feedback or any other kind of suggestions you may have, please contact me at kennethdevelops+contact@gmail.com
+
 ## See Also
 
 * [Unity User Manual - Using the Asset Store](https://docs.unity3d.com/Manual/AssetStore.html)
