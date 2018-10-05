@@ -9,7 +9,11 @@ Just after purchasing ProLibrary in the Asset Store you should be prompted to do
 
 As seen above, it is no more than a single file, so as long as you import that it is ok. I recommend you to not change the location of the library for precaution.
 
-After the import is done, you'll see the Unity Editor loading the library and after a few seconds you'll be ready to begin using ProLibrary by just importing the namespace of the script you want to use. 
+After the import is done, you'll see the Unity Editor loading the library and after a few seconds you'll be ready to begin using ProLibrary by just importing the namespace of the script you want to use, like this:
+
+```c#
+using KennethDevelops.ProLibrary.DataStructures;
+```
 
 Check the other pages in this wiki to see examples about how to use the library properly.
 
