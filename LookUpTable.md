@@ -1,8 +1,6 @@
-A LookUp Table is a [Data Structure](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Structures) containing an **array** that maps input values to output values, similar to [Dictionary](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2?view=netframework-4.7.2). The big difference is that when adding a new array item, you don't put the input (key) and the output (value) but only the **input (key)** and the **method to calculate that output value**.
+A LookUp Table is a [Data Structure](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Structures) containing an **array** that maps input keys to output values. 
 
-A LookUp Table then is used to replace runtime computation with a simpler array indexing operation. In other words, it is used to execute a calculation only once for the same input.
-
-
+It is used to replace runtime computation with a simpler array indexing operation. In other words, it is used to execute a calculation only once for the same input.
 
 ## Constructors
 
