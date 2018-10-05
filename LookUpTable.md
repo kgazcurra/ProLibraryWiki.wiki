@@ -1,6 +1,6 @@
 A LookUp Table is a [Data Structure](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Structures) containing an **array** that maps input keys to output values. 
 
-It is used to replace runtime computation with a simpler array indexing operation. In other words, it is used to execute a calculation only once for the same input.
+It is used to replace runtime computation with a simpler array indexing operation. In other words, it is used to execute a process or calculation only once for the same input.
 
 ## Constructors
 
