@@ -54,6 +54,6 @@ var value = lookUpTable.GetValue(key);
 
 The _key_ being the input of the process. Once you get a value with a key it won't be necessary to run it any further for that same key, as it is now stored in its memory.
 
-## Usages
+## Common Usages
 
 ## See Also
