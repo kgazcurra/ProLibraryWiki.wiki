@@ -1,4 +1,4 @@
-![alt=ProLibrary](https://github.com/kgazcurra/ProLibraryWiki/blob/master/ProLibrary_logo.jpg)
+![alt=ProLibrary](https://github.com/kgazcurra/ProLibraryWiki/blob/master/ProLibrary_logo_bright.png)
 * [Home](https://github.com/kgazcurra/ProLibraryWiki/wiki)
 * [Data Structures](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Structures)
   * [LookUpTable](https://github.com/kgazcurra/ProLibraryWiki/wiki/LookUpTable)
