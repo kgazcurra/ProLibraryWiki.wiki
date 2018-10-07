@@ -2,19 +2,11 @@ An **object pool** is a **design pattern** that stores a set of objects that are
 
 The **PoolManager** facilitates the **creation** and **configuration** of an object pool. 
 
-## Constructors
-
-* _**LookUpTable<TKey, TValue>(Func<TKey, TValue> process)**_ - Initializes a new instance of the LookUpTable class with the function that will be used to calculate the output value for every input key.
-
-## Properties
-
-* _**this[TKey key]**_ - Returns the requested value.
-
 ## Methods
 
-* _**GetValue(TKey key)**_ - Returns the requested value.
-
-
+* _**GetInstance(string poolName)**_ - Returns a PoolManager by its GameObject's name.
+* _**AcquireObject(Vector3 position, Quaternion rotation)**_ - Acquires an object from the pool, while asigning it its position and rotation.
+* _**Dispose(IPoolObject poolObject)**_ - Returns an object to the pool.
 
 ## Getting Started
 
