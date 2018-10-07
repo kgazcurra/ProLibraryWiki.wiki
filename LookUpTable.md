@@ -18,7 +18,7 @@ It is used to replace runtime computation with a simpler array indexing operatio
 
 ## Getting Started
 
-First of all, need to **import the namespace** of ProLibrary's Data Structures:
+First of all, you need to **import the namespace** of ProLibrary's Data Structures:
 
 ```c#
 using KennethDevelops.ProLibrary.DataStructures;
