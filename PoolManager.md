@@ -4,8 +4,8 @@ The **PoolManager** facilitates the **creation** and **configuration** of an obj
 
 ## Properties
 
-* _**float initialQuantity**_ - The amount of GameObjects that will initially be created when the game starts.
-* _**GameObject prefab**_ - The prefab of the GameObject that will be instantiated.
+* _**initialQuantity**_ - The amount of GameObjects that will initially be created when the game starts.
+* _**prefab**_ - The prefab of the GameObject that will be instantiated.
 
 ## Methods
 
