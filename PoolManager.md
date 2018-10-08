@@ -26,7 +26,33 @@ Then we add the component "PoolManager" to it
 
 As we can see, PoolManager has 2 parameters, _**initialQuantity**_ (the amount of GameObjects that will initially be created when the game starts) and _**prefab**_ (the prefab of the GameObject that will be instantiated). For this example, we'll let initialQuantity in its default value(5) and we'll be focusing on the prefab.
 
-Now, we can't just put any prefab in there, it has to be a GameObject containing a script that inherits from both MonoBehaviour and IPoolObject. So, we create one:
+Now, we can't just put any prefab in there, it has to be a GameObject containing a script that inherits from both MonoBehaviour and IPoolObject. So, we create one.
+
+First of all, we make sure we are importing the Pool and the Managers namespace:
+
+```c#
+using KennethDevelops.ProLibrary.Managers;
+using KennethDevelops.ProLibrary.DataStructures.Pool;
+```
+Then we can inherit from MonoBehaviour and implement the interface IPoolObject.
+
+```c#
+public class Bullet : MonoBehaviour, IPoolObject{
+    
+    public void OnAcquire(){
+
+    }
+
+    public void OnDispose(){
+    
+    }
+    
+}
+```
+
+We can see that when implementing IPoolObject we are implementing the methods _OnAcquire()_ and _OnDispose()_
+
+
 
 
 
