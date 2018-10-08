@@ -39,19 +39,79 @@ Then we can inherit from MonoBehaviour and implement the interface IPoolObject.
 ```c#
 public class Bullet : MonoBehaviour, IPoolObject{
     
-    public void OnAcquire(){
+    public void OnAcquire()
+    {
 
     }
 
-    public void OnDispose(){
+    public void OnDispose()
+    {
     
     }
     
 }
 ```
 
-We can see that when implementing IPoolObject we are implementing the methods _OnAcquire()_ and _OnDispose()_
+We can see that when implementing IPoolObject we are implementing the methods _OnAcquire()_ and _OnDispose()_. The first will be called every time the GameObject is retrieved from the pool and the second will be called every time it is about to be disabled and return to the pool.
 
+But before focusing on that, we'll add some code to make the bullet move:
+
+```c#
+public class Bullet : MonoBehaviour, IPoolObject{
+    
+    public float speed;
+    
+    void Update()
+    {
+        transform.position += transform.forward * speed * Time.deltaTime;
+    }
+
+    public void OnAcquire()
+    {
+
+    }
+
+    public void OnDispose()
+    {
+    
+    }
+    
+}
+```
+
+Ok, so that'll make our bullet move successfully... But we don't want it to move to infinity, we want it to be **disposed** after the bullet is out of sight. Now, there's multiple ways to approach this but for now we're making a Coroutine that after some time will call the PoolManager and dispose itself from the pool. And we have the perfect tool for that in ProLibrary: [WaitForSecondsAndDo](https://github.com/kgazcurra/ProLibraryWiki/wiki/WaitForSecondsAndDo)
+
+```c#
+public class Bullet : MonoBehaviour, IPoolObject{
+    
+    public float speed;
+    public float secondsToDestroy = 2;
+
+    private Coroutine _disposeCoroutine;
+
+    
+    void Update()
+    {
+        transform.position += transform.forward * speed * Time.deltaTime;
+    }
+
+    public void OnAcquire()
+    {
+        _disposeCoroutine = StartCoroutine(new WaitForSecondsAndDo(secondsToDestroy, DisposeBullet));
+    }
+
+    private void DisposeBullet()
+    {
+        PoolManager.GetInstance("BulletPool").Dispose(this);
+    }
+
+    public void OnDispose()
+    {
+        if (_disposeCoroutine != null) StopCoroutine(_disposeCoroutine);
+    }
+    
+}
+```
 
 
 
