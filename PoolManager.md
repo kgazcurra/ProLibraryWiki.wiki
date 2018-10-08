@@ -10,7 +10,19 @@ The **PoolManager** facilitates the **creation** and **configuration** of an obj
 
 ## Getting Started
 
-First of all, you need to **import the namespace** of ProLibrary's Managers:
+First of all, you need to create an empty GameObject
+
+[[https://github.com/kgazcurra/ProLibraryWiki/blob/master/PoolManager/1.PNG|alt=ProLibrary]]
+
+Now rename it to whatever you want, in this example we're making a BulletPool, so that'll be its name. Remember this name, it is important to access this pool later.
+
+Then we add the component "PoolManager" to it
+[[https://github.com/kgazcurra/ProLibraryWiki/blob/master/PoolManager/2.PNG|alt=ProLibrary]]
+
+As we can see, PoolManager has 2 parameters, initialQuantity
+
+
+
 
 ```c#
 using KennethDevelops.ProLibrary.Managers;
