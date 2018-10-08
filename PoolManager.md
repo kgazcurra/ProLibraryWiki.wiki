@@ -10,10 +10,10 @@ The **PoolManager** facilitates the **creation** and **configuration** of an obj
 
 ## Getting Started
 
-First of all, you need to **import the namespace** of ProLibrary's Data Structures:
+First of all, you need to **import the namespace** of ProLibrary's Managers:
 
 ```c#
-using KennethDevelops.ProLibrary.DataStructures;
+using KennethDevelops.ProLibrary.Managers;
 ```
 
 Then you can instantiate it in your script wherever you want by passing as a parameter the method you want outputs to be calculated with:
