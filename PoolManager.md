@@ -2,6 +2,11 @@ An **object pool** is a **design pattern** that stores a set of objects that are
 
 The **PoolManager** facilitates the **creation** and **configuration** of an object pool. 
 
+## Properties
+
+* _**float initialQuantity**_ - The amount of GameObjects that will initially be created when the game starts.
+* _**GameObject prefab**_ - The prefab of the GameObject that will be instantiated.
+
 ## Methods
 
 * _**GetInstance(string poolName)**_ - Returns a PoolManager by its GameObject's name.
@@ -10,7 +15,7 @@ The **PoolManager** facilitates the **creation** and **configuration** of an obj
 
 ## Getting Started
 
-First of all, you need to create an empty GameObject
+First of all, we need to create an empty GameObject
 
 [[https://github.com/kgazcurra/ProLibraryWiki/blob/master/PoolManager/1.PNG|alt=ProLibrary]]
 
@@ -19,7 +24,15 @@ Now rename it to whatever you want, in this example we're making a BulletPool, s
 Then we add the component "PoolManager" to it
 [[https://github.com/kgazcurra/ProLibraryWiki/blob/master/PoolManager/2.PNG|alt=ProLibrary]]
 
-As we can see, PoolManager has 2 parameters, initialQuantity
+As we can see, PoolManager has 2 parameters, _**initialQuantity**_ (the amount of GameObjects that will initially be created when the game starts) and _**prefab**_ (the prefab of the GameObject that will be instantiated). For this example, we'll let initialQuantity in its default value(5) and we'll be focusing on the prefab.
+
+Now, we can't just put any prefab in there, it has to be a GameObject containing a script that inherits from both MonoBehaviour and IPoolObject. So, we create one:
+
+
+
+
+
+
 
 
 
