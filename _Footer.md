@@ -1,1 +1,1 @@
-![KennethDevelops](https://github.com/kgazcurra/ProLibraryWiki/blob/master/logo_dark.png)
+![KennethDevelops](https://github.com/kgazcurra/ProLibraryWiki/blob/master/logo_dark_long.png)
