@@ -7,6 +7,12 @@ IPoolObject is an interface that every class has to implement in order to become
 
 ## Getting Started
 
+To implement this interface, you first need to import the namespace of ProLibrary's Data Structures:
+
+```c#
+using KennethDevelops.ProLibrary.DataStructures;
+```
+
 To know how to use the IPoolObject interface, please read further into [PoolManager's Getting Started section](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
 
 ## See Also
