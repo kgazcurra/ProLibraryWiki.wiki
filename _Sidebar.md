@@ -11,5 +11,4 @@
   * [Dijkstra](https://github.com/kgazcurra/ProLibraryWiki/wiki/Dijkstra)
   * [AStar](https://github.com/kgazcurra/ProLibraryWiki/wiki/AStar)
   * [ThetaStar](https://github.com/kgazcurra/ProLibraryWiki/wiki/ThetaStar)
-
 * [Utilities](https://github.com/kgazcurra/ProLibraryWiki/wiki/Utilities)
