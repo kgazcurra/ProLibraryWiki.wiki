@@ -128,6 +128,17 @@ Then, we want to start the coroutine every time the Bullet is spawned:
     }
 ```
 
+We use the WaitForSecondsAndDo class and we pass it the time we want it to wait (secondsToDestroy) and the function that will dispose the bullet.
+
+To dispose the bullet we get the PoolManager with the name of its GameObject, earlier we named it "BulletPool". Then we execute the method Dispose and pass it the IPoolObject we want to return to the pool, in this case, the same instance of Bullet that's executing the function: _this_.
+
+```c#
+    private void DisposeBullet()
+    {
+        PoolManager.GetInstance("BulletPool").Dispose(this);
+    }
+```
+
 And when we dispose the bullet, we want to stop the coroutine in case it's still running. This is in case the bullet may be disposed for other reasons, like it being destroyed because it collided with something. Right now we're not going to focus on damage and collisions, but it's a good practice to prevent these scenarios from an early stage.
 
 ```c#
