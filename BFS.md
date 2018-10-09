@@ -1,4 +1,4 @@
-BFS is an algorithm for searching [Tree](https://github.com/kgazcurra/ProLibraryWiki/wiki/Tree) or graph data structures. The algorithm starts at the root node and explores all of the neighbor nodes at the present depth prior to moving on to the nodes at the next depth level.
+BFS (Breadth First Search) is an algorithm for searching [Tree](https://github.com/kgazcurra/ProLibraryWiki/wiki/Tree) or graph data structures. The algorithm starts at the root node and explores all of the neighbor nodes at the present depth prior to moving on to the nodes at the next depth level.
 
 This algorithm could also be of use in bigger procedural algorithms.
 
