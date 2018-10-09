@@ -9,6 +9,7 @@
   * [WeightedNode](https://github.com/kgazcurra/ProLibraryWiki/wiki/WeightedNode)
 * [Managers](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
   * [PoolManager](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
+  * [ResourcesManager](https://github.com/kgazcurra/ProLibraryWiki/wiki/ResourcesManager)
 * [Pathfinding](https://github.com/kgazcurra/ProLibraryWiki/wiki/Pathfinding)
   * [DFS](https://github.com/kgazcurra/ProLibraryWiki/wiki/DFS)
   * [BFS](https://github.com/kgazcurra/ProLibraryWiki/wiki/BFS)
