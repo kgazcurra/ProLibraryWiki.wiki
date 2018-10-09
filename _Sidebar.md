@@ -7,7 +7,6 @@
   * [Tree](https://github.com/kgazcurra/ProLibraryWiki/wiki/Tree)
   * [TreeNode](https://github.com/kgazcurra/ProLibraryWiki/wiki/TreeNode)
   * [WeightedNode](https://github.com/kgazcurra/ProLibraryWiki/wiki/WeightedNode)
-* [Extensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/Extensions)
 * [Managers](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
   * [PoolManager](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
 * [Pathfinding](https://github.com/kgazcurra/ProLibraryWiki/wiki/Pathfinding)
@@ -18,4 +17,4 @@
   * [ThetaStar](https://github.com/kgazcurra/ProLibraryWiki/wiki/ThetaStar)
 * [Utilities](https://github.com/kgazcurra/ProLibraryWiki/wiki/Utilities)
   * [WaitForSecondsAndDo](https://github.com/kgazcurra/ProLibraryWiki/wiki/WaitForSecondsAndDo)
-
+* [Extensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/Extensions)
