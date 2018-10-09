@@ -1,4 +1,4 @@
-DFS is an algorithm for searching [Tree](https://github.com/kgazcurra/ProLibraryWiki/wiki/Tree) or graph data structures. The algorithm starts at the root node and explores as far as possible along each branch before backtracking.
+DFS (Depth First Search) is an algorithm for searching [Tree](https://github.com/kgazcurra/ProLibraryWiki/wiki/Tree) or graph data structures. The algorithm starts at the root node and explores as far as possible along each branch before backtracking.
 
 This algorithm could also be of use in bigger procedural algorithms.
 
