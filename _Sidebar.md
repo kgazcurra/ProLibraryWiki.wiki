@@ -4,6 +4,8 @@
   * [IPoolObject](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject)
   * [LookUpTable](https://github.com/kgazcurra/ProLibraryWiki/wiki/LookUpTable)
   * [PriorityQueue](https://github.com/kgazcurra/ProLibraryWiki/wiki/PriorityQueue)
+  * [Tree](https://github.com/kgazcurra/ProLibraryWiki/wiki/Tree)
+  * [TreeNode](https://github.com/kgazcurra/ProLibraryWiki/wiki/TreeNode)
 * [Extensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/Extensions)
 * [Managers](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
   * [PoolManager](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
