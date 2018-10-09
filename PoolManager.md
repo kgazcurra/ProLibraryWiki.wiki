@@ -113,14 +113,29 @@ public class Bullet : MonoBehaviour, IPoolObject{
 }
 ```
 
+To go a little slower, first we added a public variable to define how much time to wait till the bullet is disposed:
 
+```c#
+    public float secondsToDestroy = 2;
+```
 
+Then, we want to start the coroutine every time the Bullet is spawned:
 
+```c#
+    public void OnAcquire()
+    {
+        _disposeCoroutine = StartCoroutine(new WaitForSecondsAndDo(secondsToDestroy, DisposeBullet));
+    }
+```
 
+And when we dispose the bullet, we want to stop the coroutine in case it's still running. This is in case the bullet may be disposed for other reasons, like it being destroyed because it collided with something. Right now we're not going to focus on damage and collisions, but it's a good practice to prevent these scenarios from an early stage.
 
-
-
-
+```c#
+    public void OnDispose()
+    {
+        if (_disposeCoroutine != null) StopCoroutine(_disposeCoroutine);
+    }
+```
 
 
 ```c#
