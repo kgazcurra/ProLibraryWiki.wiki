@@ -81,6 +81,14 @@ public class Bullet : MonoBehaviour, IPoolObject{
 
 Ok, so that'll make our bullet move successfully... But we don't want it to move to infinity, we want it to be **disposed** after the bullet is out of sight. Now, there's multiple ways to approach this but for now we're making a Coroutine that after some time will call the PoolManager and dispose itself from the pool. And we have the perfect tool for that in ProLibrary: [WaitForSecondsAndDo](https://github.com/kgazcurra/ProLibraryWiki/wiki/WaitForSecondsAndDo)
 
+First, we import the WaitForSecondsAndDo's namespace:
+
+```c#
+using KennethDevelops.ProLibrary.Util;
+```
+
+And then we can focus on the Bullet's script:
+
 ```c#
 public class Bullet : MonoBehaviour, IPoolObject{
     
@@ -128,7 +136,7 @@ Then, we want to start the coroutine every time the Bullet is spawned:
     }
 ```
 
-We use the WaitForSecondsAndDo class and we pass it the time we want it to wait (secondsToDestroy) and the function that will dispose the bullet.
+We use the [WaitForSecondsAndDo](https://github.com/kgazcurra/ProLibraryWiki/wiki/WaitForSecondsAndDo) utility and we pass it the time we want it to wait (secondsToDestroy) and the function that will dispose the bullet (DisposeBullet).
 
 To dispose the bullet we get the PoolManager with the name of its GameObject, earlier we named it "BulletPool". Then we execute the method Dispose and pass it the IPoolObject we want to return to the pool, in this case, the same instance of Bullet that's executing the function: _this_.
 
@@ -147,6 +155,54 @@ And when we dispose the bullet, we want to stop the coroutine in case it's still
         if (_disposeCoroutine != null) StopCoroutine(_disposeCoroutine);
     }
 ```
+
+Now that we finally finished making our Bullet script, we attach it to a prefab and put that prefab in the PoolManager:
+
+[[https://github.com/kgazcurra/ProLibraryWiki/blob/master/PoolManager/3.PNG|alt=ProLibrary]]
+
+[[https://github.com/kgazcurra/ProLibraryWiki/blob/master/PoolManager/4.PNG|alt=ProLibrary]]
+
+And if we hit "Play" we'll see that the Pool successfully instantiates the amount of Bullets we told it to at the start of the game:
+
+[[https://github.com/kgazcurra/ProLibraryWiki/blob/master/PoolManager/5.PNG|alt=ProLibrary]]
+
+Now, what kind of game is it if we can't even fire those bullets, right? So we'll go into the main character's script and make it able to shoot through the PoolManager.
+
+We have our simple Player script here, which is only able to rotate. We also have the position from which we'll spawn bullets (bulletSpawn).
+
+```c#
+public class Player : MonoBehaviour{
+
+    public float rotateAngle = 1;
+    public Transform bulletSpawn;
+	
+    void Update()
+    {
+        Rotate(Input.GetAxisRaw("Horizontal"));
+    }
+	
+    private void Rotate(float axis)
+    {
+        var rotation = Quaternion.AngleAxis(axis * rotateAngle, Vector3.up);
+        transform.forward = rotation * transform.forward;
+    }
+	
+}
+```
+
+Now, to shoot Bullets we first need to access to the PoolManager, our "BulletPool":
+
+```c#
+var pool = PoolManager.GetInstance("BulletPool");
+```
+
+And then we can tell it to give us one object from the pool and specify the position and rotation it will have when it's spawned:
+
+```c#
+pool.AcquireObject<Bullet>(bulletSpawn.position, transform.rotation);
+```
+
+-------
 
 
 ```c#
