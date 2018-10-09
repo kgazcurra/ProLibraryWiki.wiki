@@ -1,6 +1,4 @@
-
 ## Methods
 
-* _**CalculatePath**_ - Calculates a path using AStar. Returns a path from start node to goal. Returns null if a path could not be found.
-* _**CalculatePath**_ - Calculates a path using AStar. Returns a path from start node to goal. Returns null if a path could not be found.
-* _**CalculatePath**_ - Calculates a path using AStar. Returns a path from start node to goal. Returns null if a path could not be found.
+* _**GetRandomItem()**_ - Returns a random item of the List/Array
+* _**Randomize()**_ - Returns a new randomized(items changes places randomly) List/Array.
