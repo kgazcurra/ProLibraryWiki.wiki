@@ -26,7 +26,7 @@ Then we add the component "PoolManager" to it
 
 As we can see, PoolManager has 2 parameters, _**initialQuantity**_ (the amount of GameObjects that will initially be created when the game starts) and _**prefab**_ (the prefab of the GameObject that will be instantiated). For this example, we'll let initialQuantity in its default value(5) and we'll be focusing on the prefab.
 
-Now, we can't just put any prefab in there, it has to be a GameObject containing a script that inherits from both MonoBehaviour and IPoolObject. So, we create one.
+Now, we can't just put any prefab in there, it has to be a GameObject containing a script that inherits from both MonoBehaviour and [IPoolObject](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject). So, we create one.
 
 First of all, we make sure we are importing the Pool and the Managers namespace:
 
@@ -34,7 +34,7 @@ First of all, we make sure we are importing the Pool and the Managers namespace:
 using KennethDevelops.ProLibrary.Managers;
 using KennethDevelops.ProLibrary.DataStructures.Pool;
 ```
-Then we can inherit from MonoBehaviour and implement the interface IPoolObject.
+Then we can inherit from MonoBehaviour and implement the interface [IPoolObject](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject).
 
 ```c#
 public class Bullet : MonoBehaviour, IPoolObject{
@@ -52,7 +52,7 @@ public class Bullet : MonoBehaviour, IPoolObject{
 }
 ```
 
-We can see that when implementing IPoolObject we are implementing the methods _OnAcquire()_ and _OnDispose()_. The first will be called every time the GameObject is retrieved from the pool and the second will be called every time it is about to be disabled and return to the pool.
+We can see that when implementing [IPoolObject](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject) we are implementing the methods _OnAcquire()_ and _OnDispose()_. The first will be called every time the GameObject is retrieved from the pool and the second will be called every time it is about to be disabled and return to the pool.
 
 But before focusing on that, we'll add some code to make the bullet move:
 
@@ -138,7 +138,7 @@ Then, we want to start the coroutine every time the Bullet is spawned:
 
 We use the [WaitForSecondsAndDo](https://github.com/kgazcurra/ProLibraryWiki/wiki/WaitForSecondsAndDo) utility and we pass it the time we want it to wait (secondsToDestroy) and the function that will dispose the bullet (DisposeBullet).
 
-To dispose the bullet we get the PoolManager with the name of its GameObject, earlier we named it "BulletPool". Then we execute the method Dispose and pass it the IPoolObject we want to return to the pool, in this case, the same instance of Bullet that's executing the function: _this_.
+To dispose the bullet we get the PoolManager with the name of its GameObject, earlier we named it "BulletPool". Then we execute the method Dispose and pass it the [IPoolObject](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject) we want to return to the pool, in this case, the same instance of Bullet that's executing the function: _this_.
 
 ```c#
     private void DisposeBullet()
@@ -207,7 +207,7 @@ Then we can tell it to give us one object from the pool and specify the position
 ```c#
 pool.AcquireObject<Bullet>(bulletSpawn.position, transform.rotation);
 ```
-The method "AcquireObject()" also returns the Bullet instance so we can perform many more operations to the returned IPoolObject, but that won't be necessary for this guide.
+The method "AcquireObject()" also returns the Bullet instance so we can perform many more operations to the returned [IPoolObject](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject), but that won't be necessary for this guide.
 
 Now we just tell it to shoot when we press the space key and there we go:
 
@@ -237,46 +237,14 @@ public class Player : MonoBehaviour{
 }
 ```
 
+And here we have it, a totally functional BulletPool working with ProLibrary's PoolManager. You can see that after 2 seconds have passed the Bullets dispose themselves.
+
+Also, you can clearly see that when the Player asks for more Bullets than the Pool has, the PoolManager instantiates even more.
+
 [[https://github.com/kgazcurra/ProLibraryWiki/blob/master/PoolManager/6.gif|alt=ProLibrary]]
 
-
--------
-
-
-```c#
-using KennethDevelops.ProLibrary.Managers;
-```
-
-Then you can instantiate it in your script wherever you want by passing as a parameter the method you want outputs to be calculated with:
-
-```c#
-void Start()
-{
-    var lookUpTable = new LookUpTable<int, int>(MultiplyByTwo);
-}
-
-public int MultiplyByTwo(int a)
-{
-    return a * 2;
-}
-```
-
-In the example above we can see that we are initializing a LookUpTable by passing it the method "MultiplyByTwo" as the only parameter.
-
-Now, to get a value we simply type:
-
-```c#
-var value = lookUpTable[key];
-```
-
-Or...
-
-```c#
-var value = lookUpTable.GetValue(key);
-```
-
-The _key_ being the input of the process. Once you get a value with a key it won't be necessary to run it any further for that same key, as it is now stored in its memory.
-
-## Common Usages
-
 ## See Also
+
+* [Wikipedia - Object Pool pattern](https://en.wikipedia.org/wiki/Object_pool_pattern)
+* [ProLibrary - IPoolObject](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject)
+* [ProLibrary - ObjectPool](https://github.com/kgazcurra/ProLibraryWiki/wiki/Object-Pool)
