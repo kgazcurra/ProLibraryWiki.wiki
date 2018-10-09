@@ -1,6 +1,7 @@
 ![alt=ProLibrary](https://github.com/kgazcurra/ProLibraryWiki/blob/master/ProLibrary_logo_bright.png)
 * [Home](https://github.com/kgazcurra/ProLibraryWiki/wiki)
 * [Data Structures](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Structures)
+  * [IPoolObject](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject)
   * [LookUpTable](https://github.com/kgazcurra/ProLibraryWiki/wiki/LookUpTable)
 * [Extensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/Extensions)
 * [Managers](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
