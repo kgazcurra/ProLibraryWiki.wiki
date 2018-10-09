@@ -4,5 +4,6 @@
   * [LookUpTable](https://github.com/kgazcurra/ProLibraryWiki/wiki/LookUpTable)
 * [Extensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/Extensions)
 * [Managers](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
+  * [PoolManager](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
 * [Pathfinding](https://github.com/kgazcurra/ProLibraryWiki/wiki/Pathfinding)
 * [Utilities](https://github.com/kgazcurra/ProLibraryWiki/wiki/Utilities)
