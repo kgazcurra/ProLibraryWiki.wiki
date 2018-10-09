@@ -11,6 +11,8 @@
 * [Managers](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
   * [PoolManager](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
 * [Pathfinding](https://github.com/kgazcurra/ProLibraryWiki/wiki/Pathfinding)
+  * [DFS](https://github.com/kgazcurra/ProLibraryWiki/wiki/DFS)
+  * [BFS](https://github.com/kgazcurra/ProLibraryWiki/wiki/BFS)
   * [Dijkstra](https://github.com/kgazcurra/ProLibraryWiki/wiki/Dijkstra)
   * [AStar](https://github.com/kgazcurra/ProLibraryWiki/wiki/AStar)
   * [ThetaStar](https://github.com/kgazcurra/ProLibraryWiki/wiki/ThetaStar)
