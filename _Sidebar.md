@@ -6,6 +6,7 @@
   * [PriorityQueue](https://github.com/kgazcurra/ProLibraryWiki/wiki/PriorityQueue)
   * [Tree](https://github.com/kgazcurra/ProLibraryWiki/wiki/Tree)
   * [TreeNode](https://github.com/kgazcurra/ProLibraryWiki/wiki/TreeNode)
+  * [WeightedNode](https://github.com/kgazcurra/ProLibraryWiki/wiki/WeightedNode)
 * [Extensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/Extensions)
 * [Managers](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
   * [PoolManager](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
