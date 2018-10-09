@@ -1,1 +1,1 @@
-KennethDevelops | Support: https://www.kennethdevelops.com/support | More info: https://www.kennethdevelops.com
+![KennethDevelops](https://github.com/kgazcurra/ProLibraryWiki/blob/master/logo_dark.png)
