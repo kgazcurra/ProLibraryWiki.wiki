@@ -12,7 +12,7 @@ This [Data Structure](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Stru
 
 ## Methods
 
-* _**Enqueue(WeightedNode<T> element)**_ - Adds an element to the Queue.
+* _**Enqueue(WeightedNode\<T\> element)**_ - Adds an element to the Queue.
 * _**Dequeue()**_ - Returns and removes from the Queue the element with minimum weight in the Queue.
 
 ## Getting Started
