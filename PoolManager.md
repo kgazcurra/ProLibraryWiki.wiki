@@ -247,4 +247,3 @@ Also, you can clearly see that when the Player asks for more Bullets than the Po
 
 * [Wikipedia - Object Pool pattern](https://en.wikipedia.org/wiki/Object_pool_pattern)
 * [ProLibrary - IPoolObject](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject)
-* [ProLibrary - ObjectPool](https://github.com/kgazcurra/ProLibraryWiki/wiki/Object-Pool)
