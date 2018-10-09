@@ -3,8 +3,13 @@
 * [Data Structures](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Structures)
   * [IPoolObject](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject)
   * [LookUpTable](https://github.com/kgazcurra/ProLibraryWiki/wiki/LookUpTable)
+  * [PriorityQueue](https://github.com/kgazcurra/ProLibraryWiki/wiki/PriorityQueue)
 * [Extensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/Extensions)
 * [Managers](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
   * [PoolManager](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
 * [Pathfinding](https://github.com/kgazcurra/ProLibraryWiki/wiki/Pathfinding)
+  * [Dijkstra](https://github.com/kgazcurra/ProLibraryWiki/wiki/Dijkstra)
+  * [AStar](https://github.com/kgazcurra/ProLibraryWiki/wiki/AStar)
+  * [ThetaStar](https://github.com/kgazcurra/ProLibraryWiki/wiki/ThetaStar)
+
 * [Utilities](https://github.com/kgazcurra/ProLibraryWiki/wiki/Utilities)
