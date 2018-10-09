@@ -190,16 +190,51 @@ public class Player : MonoBehaviour{
 }
 ```
 
-Now, to shoot Bullets we first need to access to the PoolManager, our "BulletPool":
+Now, to shoot Bullets we first need to access to the PoolManager, our "BulletPool". For this we import PoolManager's namespace:
+
+```c#
+using KennethDevelops.ProLibrary.Managers;
+```
+
+And then we can access the PoolManager:
 
 ```c#
 var pool = PoolManager.GetInstance("BulletPool");
 ```
 
-And then we can tell it to give us one object from the pool and specify the position and rotation it will have when it's spawned:
+Then we can tell it to give us one object from the pool and specify the position and rotation it will have when it's spawned:
 
 ```c#
 pool.AcquireObject<Bullet>(bulletSpawn.position, transform.rotation);
+```
+The method "AcquireObject()" also returns the Bullet instance so we can perform many more operations to the returned IPoolObject, but that won't be necessary for this guide.
+
+Now we just tell it to shoot when we press the space key and there we go:
+
+```c#
+public class Player : MonoBehaviour{
+
+    public float rotateAngle = 1;
+    public Transform bulletSpawn;
+	
+    void Update()
+    {
+        Rotate(Input.GetAxisRaw("Horizontal"));
+        
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            var pool = PoolManager.GetInstance("BulletPool");
+            pool.AcquireObject<Bullet>(bulletSpawn.position, transform.rotation);
+        }
+    }
+	
+    private void Rotate(float axis)
+    {
+        var rotation = Quaternion.AngleAxis(axis * rotateAngle, Vector3.up);
+        transform.forward = rotation * transform.forward;
+    }
+	
+}
 ```
 
 -------
