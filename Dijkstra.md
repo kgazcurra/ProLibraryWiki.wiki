@@ -1,4 +1,4 @@
-Dijktra is an algorithm for finding the shortest path between nodes in a graph.
+Dijkstra is an algorithm for finding the shortest path between nodes in a graph.
 
 ## Methods
 
