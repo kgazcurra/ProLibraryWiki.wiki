@@ -15,7 +15,7 @@ The **PoolManager** facilitates the **creation** and **configuration** of an obj
 
 ## Youtube Tutorial
 
-[![Click here to see](https://img.youtube.com/vi/SB2sm_l19iU/0.jpg)](https://www.youtube.com/watch?v=SB2sm_l19iU)
+[![Click here to watch](https://i.imgur.com/p45R2h1.png)](https://www.youtube.com/watch?v=SB2sm_l19iU)
 
 ## Getting Started
 
