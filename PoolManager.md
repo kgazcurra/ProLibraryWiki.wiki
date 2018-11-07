@@ -13,6 +13,10 @@ The **PoolManager** facilitates the **creation** and **configuration** of an obj
 * _**AcquireObject(Vector3 position, Quaternion rotation)**_ - Acquires an object from the pool, while asigning it its position and rotation.
 * _**Dispose(IPoolObject poolObject)**_ - Returns an object to the pool.
 
+## Youtube Tutorial
+
+[![Click here to see](https://img.youtube.com/vi/SB2sm_l19iU/0.jpg)](https://www.youtube.com/watch?v=SB2sm_l19iU)
+
 ## Getting Started
 
 First of all, we need to create an empty GameObject
