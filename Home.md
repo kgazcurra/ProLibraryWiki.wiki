@@ -19,11 +19,15 @@ Check the other pages in this wiki to see examples about how to use the library 
 
 ## Support
 
-If you have encountered any issues with ProLibrary please contact me at kennethdevelops+support@gmail.com
+If you have encountered any issues with the product please fill this form: https://goo.gl/forms/k2bxEeoUS5XkfZKo2
 
-Please be kind enough to explain the issue as best as you can. Images, gifs and/or video will also be appreciated if you think it could help to understand the problem.
+Or you can contact me at kennethdevelops+support@gmail.com
 
-For any other comment on this wiki or ProLibrary itself, feedback or any other kind of suggestions you may have, please contact me at kennethdevelops+contact@gmail.com
+Please be kind enough to **explain the issue as best as you can**. **Images**, **gifs** and/or **video** will also be appreciated if you think it could help understand the problem.
+
+For any other comment on this wiki or the product itself, feedback or any other kind of suggestions you may have, you can fill this form: https://goo.gl/forms/Bltw82mtyn6pDobf1
+
+Or you can contact me at kennethdevelops+contact@gmail.com
 
 ## See Also
 
