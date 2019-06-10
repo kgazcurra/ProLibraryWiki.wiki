@@ -1,4 +1,4 @@
-WaitForConditionAndDo is a Utility class, similar to WaitForSecondsAndDo with the difference that only executes the action when the condition is true.
+WaitForConditionAndDo is a Utility class, similar to WaitForSecondsAndDo with the difference that it only executes the action when the condition is true.
 
 ## Constructors
 
