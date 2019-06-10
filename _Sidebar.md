@@ -19,6 +19,7 @@
   * [ThetaStar](https://github.com/kgazcurra/ProLibraryWiki/wiki/ThetaStar)
 * [Utilities](https://github.com/kgazcurra/ProLibraryWiki/wiki/Utilities)
   * [WaitForSecondsAndDo](https://github.com/kgazcurra/ProLibraryWiki/wiki/WaitForSecondsAndDo)
+  * [DoNotDestroyOnLoad](https://github.com/kgazcurra/ProLibraryWiki/wiki/DoNotDestroyOnLoad)
 * [Extensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/Extensions)
   * [ArrayExtensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/ArrayExtensions)
   * [CameraExtensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/CameraExtensions)
