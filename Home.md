@@ -5,7 +5,7 @@ ProLibrary is a collection of scripts including [Extensions](https://github.com/
 ## Getting Started
 Just after purchasing ProLibrary in the Asset Store you should be prompted to download and import the Asset and then the following dialog will appear:
 
-[[https://github.com/kgazcurra/ProLibraryWiki/blob/master/importing.PNG|alt=Importing ProLibrary]]
+[[https://github.com/kgazcurra/ProLibraryWiki/blob/master/importing_v1.5.0.PNG|alt=Importing ProLibrary]]
 
 As seen above, it is no more than a single file, so as long as you import that it is ok. I recommend you to not change the location of the library for precaution.
 
