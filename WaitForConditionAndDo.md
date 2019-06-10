@@ -2,7 +2,7 @@ WaitForConditionAndDo is a Utility class, similar to WaitForSecondsAndDo with th
 
 ## Constructors
 
-* _**WaitForConditionAndDo(Func<bool> condition, Action action)**_ - Creates a new WaitForConditionAndDo instance, with _condition_ being the condition that will be expected to be true before performing an action, and _action_ the method to invoke.
+* _**WaitForConditionAndDo(Func\<bool\> condition, Action action)**_ - Creates a new WaitForConditionAndDo instance, with _condition_ being the condition that will be expected to be true before performing an action, and _action_ the method to invoke.
 
 ## Methods
 
